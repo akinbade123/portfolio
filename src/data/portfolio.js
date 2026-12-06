@@ -138,7 +138,7 @@ export const skills = [
   {
     title: "Backend Development",
     items: [
-      { name: "Express js", level: "Advanced" },
+      { name: "Express js", level: "Advanced", icon: "express" },
       { name: "Node.js", level: "Advanced" },
       { name: "MongoDB", level: "Advanced" },
       { name: "Postman", level: "Advanced" },
