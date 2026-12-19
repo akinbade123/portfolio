@@ -48,7 +48,6 @@ export const projects = [
     image: "/nova img.png",
     tech: ["React", "Tailwind CSS"],
     live: "https://nova-store-eta-ruby.vercel.app/",
-  
   },
   {
     title: "Larva Coding Academy",
@@ -59,14 +58,26 @@ export const projects = [
     live: "https://larva-coding-academy.vercel.app",
     code: "http://",
   },
-  // {
-  //   title: "Project Three",
-  //   description: "Short description of what the project does and your role.",
-  //   image: "/projects/project3.png",
-  //   tech: ["React", "MongoDB"],
-  //   live: "",
-  //   code: "",
-  // },
+  {
+    title: "Movie-rental app",
+    description:
+      "A full-stack streaming platform where users browse movies, watch trailers, save titles to a list and subscribe for 30 days of access. A separate admin dashboard manages movies, genres, users and uploads.",
+    image: "/movie ap.png",
+    tech: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Cloudflare R2",
+      "PayStack",
+      "Cloudflare Workers",
+      "Render",
+    ],
+    live: "https://movie-client.logmanjoy.workers.dev/",
+    code: "https://github.com/akinbade123/movie-rentals",
+  },
   // {
   //   title: "Project four",
   //   description: "Short description of what the project does and your role.",
